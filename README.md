@@ -546,7 +546,7 @@ A: 可以。编辑`templates/index.html.j2`文件中的CSS部分。
 
 ## 许可证
 
-本工具是CloudClass-Desktop项目的一部分，遵循项目的开源许可证。
+本工具是项目的一部分，遵循项目的开源许可证。
 
 ## 维护和更新
 
@@ -557,7 +557,7 @@ A: 可以。编辑`templates/index.html.j2`文件中的CSS部分。
 
 ## 技术支持
 
-如有问题，请在CloudClass-Desktop仓库提交issue。
+如有问题，请在仓库提交issue。
 
 ---
 
